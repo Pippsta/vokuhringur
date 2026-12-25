@@ -4,20 +4,20 @@
     "chess": "online chess endgame timestamps (chess.com + lichess merged)",
     "friend": "friend observations (manual, minute-precision, point observations)"
   },
-  "generated_at": "2026-12-24T13:37:38Z",
+  "generated_at": "2026-12-25T13:28:29Z",
   "timezone_note": "Iceland is UTC year-round (no DST); ts is UTC and equals local time. Friend timestamps are entered in Iceland local time and treated as UTC.",
   "counts": {
     "by_source": {
-      "chess": 8483,
+      "chess": 8484,
       "friend": 103
     },
     "input_rows": {
       "chess_com": 1190,
-      "lichess": 7296,
+      "lichess": 7297,
       "friend": 103
     },
     "excluded_daily_games": 3,
-    "total": 8586
+    "total": 8587
   },
   "observations": [
     {
@@ -34362,6 +34362,10 @@
     },
     {
       "ts": "2026-12-24T13:28:41Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-24T17:42:33Z",
       "source": "chess"
     }
   ]
