@@ -4,20 +4,20 @@
     "chess": "online chess endgame timestamps (chess.com + lichess merged)",
     "friend": "friend observations (manual, minute-precision, point observations)"
   },
-  "generated_at": "2026-12-27T12:59:12Z",
+  "generated_at": "2026-12-30T13:59:48Z",
   "timezone_note": "Iceland is UTC year-round (no DST); ts is UTC and equals local time. Friend timestamps are entered in Iceland local time and treated as UTC.",
   "counts": {
     "by_source": {
-      "chess": 8489,
+      "chess": 8510,
       "friend": 103
     },
     "input_rows": {
       "chess_com": 1190,
-      "lichess": 7302,
+      "lichess": 7323,
       "friend": 103
     },
     "excluded_daily_games": 3,
-    "total": 8592
+    "total": 8613
   },
   "observations": [
     {
@@ -34386,6 +34386,90 @@
     },
     {
       "ts": "2026-12-26T15:19:12Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-27T16:04:54Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-28T01:36:40Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-28T02:24:33Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-28T02:30:34Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-28T02:52:20Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-28T03:05:24Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-28T05:25:26Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-29T00:50:48Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-29T00:55:09Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-29T03:05:40Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-29T05:57:38Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-29T06:30:34Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-29T16:35:49Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-29T17:49:38Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-29T18:05:49Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-29T18:15:11Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-29T18:21:04Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-29T23:59:10Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-30T00:07:32Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-30T00:17:33Z",
+      "source": "chess"
+    },
+    {
+      "ts": "2026-12-30T02:50:05Z",
       "source": "chess"
     }
   ]
